@@ -1,5 +1,3 @@
-# Terms of Service for DisTube
-
 ## Introduction
 
 Thank you for choosing DisTube ("Bot"). These Terms of Service ("Terms") govern your use of our Bot and its related services on Discord. By invoking and using the Bot, you agree to comply with these Terms.
